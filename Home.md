@@ -1,4 +1,4 @@
-# Pyhon asennusongelman korjaaminen
+# Pyhon-asennusongelman korjaaminen
 Pyhtonin ja siihen liittyvän virtuaaliympäristön voi saada toimimaan seuraavilla ohejeilla
 
 ## Pythonin käynnistäminen
