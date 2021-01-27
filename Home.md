@@ -20,7 +20,7 @@ Komento luo kansioon `venv`-kansion. Sen sisältä löytyy joukko kansioita. Vir
 
 Testasin tämän toiminnan marraskuussa tehdyllä virtuaalikoneella ja se näyttäisi toimivan hyvin. Virtuaalikoneessa on tosin hieman vanhempi Python-versio (3.8) joka on ns. LTS-versio.
 
-Kiitos Patrickille stackowerflow-linkistä.
+_Kiitos Patrickille stackowerflow-linkistä_.
 
 
 
