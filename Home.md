@@ -2,4 +2,17 @@
 
 Windows sovelluskaupan virhe voi aiheuttaa sen, että Python-tulkin käynnistys ei onnistu. Virhe on tullut Windows 10 päivityksen myötä, eikä siitä ole vielä mainintaa Pythonin asennussivuilla. Virheen voi korjata seuraavasti:
 
+![Sovelluslinkit](https://github.com/MikaVainio/PythonYmparisto/blob/main/AppExecAlias.PNG)
+
+Pyhtonia koskevat asetukset otetaan pois käytöstä.
+
+Myös virtuaaliympäristön käyttöönottoa koskevassa ohjeessa on virhe. Komennossa käytetään kenoviivoja `\`, eikä kauttaviiva `/`. Myöskään pääversiota ei enää esiinny komennossa. Esimerkki virtuaaliympäristön luomisesta `test`-kansioon on alla.
+
+`C:\Users\mika.vainio.adm>python -m venv C:\test\venv`
+
+Komento luo kansioon `venv`-kansion. Sen sisältä löytyy joukko kansioita. Virtuaaliympäristö otetaan käyttöön `scripts`-kansiosta löytällä komentojonolla `activate.bat` komentotulkista `cmd.exe` tai Powershell-skriptillä `Activate.ps1`.
+
+
+
+
 
