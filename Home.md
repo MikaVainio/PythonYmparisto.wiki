@@ -18,7 +18,7 @@ Myös virtuaaliympäristön käyttöönottoa koskevassa ohjeessa on virhe. Komen
 
 Komento luo kansioon `venv`-kansion. Sen sisältä löytyy joukko kansioita. Virtuaaliympäristö otetaan käyttöön `scripts`-kansiosta löytyvällä komentojonolla `activate.bat` komentotulkista `cmd.exe` tai Powershell-skriptillä `Activate.ps1`, 
 
-Testasin tämän toiminnan marraskuussa tehdyllä virtuaalikoneella ja se näyttäisi toimivan hyvin. Virtuaalikoneessa on tosin hieman vanhempi Python-versio (3.8) joka on ns. LTS-versio.
+Testasin tämän toiminnan marraskuussa tehdyllä virtuaalikoneella ja se näyttäisi toimivan hyvin. Virtuaalikoneessa on tosin hieman vanhempi Python-versio (3.8) joka on ns. LTR-versio.
 
 _Kiitos Patrickille stackowerflow-linkistä_.
 
